@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="950" viewBox="0 0 1500 950">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#2563eb"/>
+    </marker>
+    <style>
+      .title { font: 700 34px Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 500 17px Arial, sans-serif; fill: #475569; }
+      .box-title { font: 700 19px Arial, sans-serif; fill: #0f172a; }
+      .box-text { font: 500 14px Arial, sans-serif; fill: #334155; }
+      .flow-text { font: 600 13px Arial, sans-serif; fill: #1d4ed8; }
+      .entity { fill: #eff6ff; stroke: #2563eb; stroke-width: 2.5; rx: 14; }
+      .process { fill: #ecfdf5; stroke: #059669; stroke-width: 2.5; rx: 14; }
+      .store { fill: #fff7ed; stroke: #ea580c; stroke-width: 2.5; rx: 14; }
+      .external { fill: #f8fafc; stroke: #64748b; stroke-width: 2.5; rx: 14; }
+      .arrow { stroke: #2563eb; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .section { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 18; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1500" height="950" fill="#f8fafc"/>
+  <text x="750" y="55" text-anchor="middle" class="title">AquaPredict Data Flow Diagram</text>
+  <text x="750" y="85" text-anchor="middle" class="subtitle">Location selection to GEE feature extraction, ML prediction, database capture, analytics and reports</text>
+
+  <rect x="45" y="125" width="1410" height="760" class="section"/>
+
+  <!-- External user -->
+  <rect x="85" y="405" width="210" height="115" class="entity"/>
+  <text x="190" y="440" text-anchor="middle" class="box-title">User / Researcher</text>
+  <text x="190" y="467" text-anchor="middle" class="box-text">Selects map point</text>
+  <text x="190" y="490" text-anchor="middle" class="box-text">Requests prediction</text>
+
+  <!-- Frontend -->
+  <rect x="365" y="390" width="230" height="145" class="process"/>
+  <text x="480" y="425" text-anchor="middle" class="box-title">P1 Frontend UI</text>
+  <text x="480" y="452" text-anchor="middle" class="box-text">Dashboard and map</text>
+  <text x="480" y="475" text-anchor="middle" class="box-text">Prediction panel</text>
+  <text x="480" y="498" text-anchor="middle" class="box-text">Datasets, reports</text>
+
+  <!-- Backend -->
+  <rect x="670" y="390" width="245" height="145" class="process"/>
+  <text x="792" y="425" text-anchor="middle" class="box-title">P2 FastAPI Backend</text>
+  <text x="792" y="452" text-anchor="middle" class="box-text">Validates request</text>
+  <text x="792" y="475" text-anchor="middle" class="box-text">Coordinates services</text>
+  <text x="792" y="498" text-anchor="middle" class="box-text">Returns API response</text>
+
+  <!-- GEE -->
+  <rect x="1030" y="160" width="285" height="145" class="external"/>
+  <text x="1172" y="195" text-anchor="middle" class="box-title">Google Earth Engine</text>
+  <text x="1172" y="222" text-anchor="middle" class="box-text">CHIRPS precipitation</text>
+  <text x="1172" y="245" text-anchor="middle" class="box-text">ERA5 climate data</text>
+  <text x="1172" y="268" text-anchor="middle" class="box-text">SRTM, Sentinel-2, WorldCover</text>
+
+  <!-- Feature vector -->
+  <rect x="1030" y="390" width="285" height="145" class="process"/>
+  <text x="1172" y="425" text-anchor="middle" class="box-title">P3 Feature Builder</text>
+  <text x="1172" y="452" text-anchor="middle" class="box-text">Elevation, slope, TWI</text>
+  <text x="1172" y="475" text-anchor="middle" class="box-text">Rainfall, temperature</text>
+  <text x="1172" y="498" text-anchor="middle" class="box-text">NDVI, land cover, lag features</text>
+
+  <!-- Model -->
+  <rect x="1030" y="615" width="285" height="145" class="process"/>
+  <text x="1172" y="650" text-anchor="middle" class="box-title">P4 ML Prediction</text>
+  <text x="1172" y="677" text-anchor="middle" class="box-text">XGBoost primary model</text>
+  <text x="1172" y="700" text-anchor="middle" class="box-text">Probability and confidence</text>
+  <text x="1172" y="723" text-anchor="middle" class="box-text">Present / absent output</text>
+
+  <!-- DB -->
+  <rect x="670" y="615" width="245" height="145" class="store"/>
+  <text x="792" y="650" text-anchor="middle" class="box-title">D1 SQLite Database</text>
+  <text x="792" y="677" text-anchor="middle" class="box-text">raw_weather_data</text>
+  <text x="792" y="700" text-anchor="middle" class="box-text">predictions</text>
+  <text x="792" y="723" text-anchor="middle" class="box-text">model_metadata, logs</text>
+
+  <!-- Analytics -->
+  <rect x="365" y="615" width="230" height="145" class="process"/>
+  <text x="480" y="650" text-anchor="middle" class="box-title">P5 Analytics Reports</text>
+  <text x="480" y="677" text-anchor="middle" class="box-text">Charts and summaries</text>
+  <text x="480" y="700" text-anchor="middle" class="box-text">Prediction history</text>
+  <text x="480" y="723" text-anchor="middle" class="box-text">Report workflow</text>
+
+  <!-- Arrows -->
+  <path d="M295 462 L365 462" class="arrow"/>
+  <text x="330" y="445" text-anchor="middle" class="flow-text">Coordinates</text>
+
+  <path d="M595 462 L670 462" class="arrow"/>
+  <text x="632" y="445" text-anchor="middle" class="flow-text">API request</text>
+
+  <path d="M915 462 L1030 462" class="arrow"/>
+  <text x="972" y="445" text-anchor="middle" class="flow-text">Feature request</text>
+
+  <path d="M1172 305 L1172 390" class="arrow"/>
+  <text x="1260" y="350" text-anchor="middle" class="flow-text">GEE variables</text>
+
+  <path d="M1172 535 L1172 615" class="arrow"/>
+  <text x="1285" y="580" text-anchor="middle" class="flow-text">Feature vector</text>
+
+  <path d="M1030 688 L915 688" class="arrow"/>
+  <text x="972" y="672" text-anchor="middle" class="flow-text">Prediction result</text>
+
+  <path d="M670 688 L595 688" class="arrow"/>
+  <text x="632" y="672" text-anchor="middle" class="flow-text">Stored data</text>
+
+  <path d="M480 615 L480 535" class="arrow"/>
+  <text x="560" y="580" text-anchor="middle" class="flow-text">Visual output</text>
+
+  <path d="M365 462 C335 462 335 688 365 688" class="arrow"/>
+  <text x="275" y="590" text-anchor="middle" class="flow-text">Dashboard feedback</text>
+
+  <path d="M670 735 C530 835 295 805 220 520" class="arrow"/>
+  <text x="450" y="830" text-anchor="middle" class="flow-text">Saved history supports user review</text>
+
+  <!-- Legend -->
+  <rect x="85" y="825" width="25" height="18" class="entity"/>
+  <text x="120" y="840" class="box-text">User interface / actor</text>
+  <rect x="315" y="825" width="25" height="18" class="process"/>
+  <text x="350" y="840" class="box-text">System process</text>
+  <rect x="540" y="825" width="25" height="18" class="store"/>
+  <text x="575" y="840" class="box-text">Data store</text>
+  <rect x="735" y="825" width="25" height="18" class="external"/>
+  <text x="770" y="840" class="box-text">External data service</text>
+</svg>

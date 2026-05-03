@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000">
+  <defs>
+    <linearGradient id="strokeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f6fff"/>
+      <stop offset="100%" stop-color="#df2e7a"/>
+    </linearGradient>
+    <style>
+      .section { font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 700; fill: #222; }
+      .boxText { font-family: Arial, Helvetica, sans-serif; font-size: 23px; fill: #333; }
+      .smallText { font-family: Arial, Helvetica, sans-serif; font-size: 20px; fill: #333; }
+      .tagText { font-family: Arial, Helvetica, sans-serif; font-size: 18px; fill: #333; }
+      .group { fill: none; stroke: url(#strokeGrad); stroke-width: 4; }
+      .box { fill: #fff; stroke: url(#strokeGrad); stroke-width: 4; }
+      .store { fill: #f29aea; stroke: #111; stroke-width: 3; }
+      .tag { fill: #d7d7d7; }
+      .arrow { stroke: #111; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+      .line { stroke: #111; stroke-width: 3; fill: none; }
+    </style>
+    <marker id="arrowhead" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <rect width="1800" height="1000" fill="#ffffff"/>
+
+  <!-- User interface -->
+  <rect x="510" y="35" width="780" height="245" class="group"/>
+  <text x="830" y="65" class="section">User Interface</text>
+
+  <rect x="755" y="88" width="290" height="58" class="box"/>
+  <text x="874" y="125" class="boxText">User</text>
+
+  <rect x="850" y="166" width="100" height="30" class="tag"/>
+  <text x="861" y="187" class="tagText">REST API</text>
+  <path class="arrow" d="M900 146 L900 166"/>
+
+  <rect x="700" y="218" width="400" height="58" class="box"/>
+  <text x="775" y="255" class="boxText">Frontend: Next.js/React</text>
+  <path class="arrow" d="M900 196 L900 218"/>
+
+  <!-- Backend and ML -->
+  <rect x="150" y="360" width="1500" height="345" class="group"/>
+  <text x="805" y="390" class="section">Backend &amp; ML</text>
+
+  <rect x="760" y="420" width="280" height="62" class="box"/>
+  <text x="810" y="459" class="boxText">Backend: FastAPI</text>
+
+  <rect x="855" y="315" width="90" height="30" class="tag"/>
+  <text x="864" y="336" class="tagText">API Calls</text>
+  <path class="arrow" d="M900 276 L900 315"/>
+  <path class="arrow" d="M900 345 L900 420"/>
+
+  <!-- Backend distribution bus -->
+  <path class="line" d="M900 482 L900 525"/>
+  <path class="line" d="M300 525 L1500 525"/>
+
+  <rect x="210" y="590" width="220" height="62" class="box"/>
+  <text x="250" y="629" class="boxText">Model Service</text>
+  <rect x="235" y="548" width="145" height="28" class="tag"/>
+  <text x="247" y="568" class="tagText">ML Inference</text>
+  <path class="arrow" d="M320 525 L320 590"/>
+
+  <rect x="540" y="590" width="230" height="62" class="box"/>
+  <text x="575" y="629" class="boxText">Data Ingestion</text>
+  <rect x="560" y="548" width="165" height="28" class="tag"/>
+  <text x="570" y="568" class="tagText">Geospatial Data</text>
+  <path class="arrow" d="M655 525 L655 590"/>
+
+  <rect x="875" y="590" width="230" height="62" class="box"/>
+  <text x="910" y="629" class="boxText">Local Database</text>
+  <rect x="890" y="548" width="130" height="28" class="tag"/>
+  <text x="900" y="568" class="tagText">Data Storage</text>
+  <path class="arrow" d="M990 525 L990 590"/>
+
+  <rect x="1210" y="590" width="230" height="62" class="box"/>
+  <text x="1245" y="629" class="boxText">Reports Service</text>
+  <rect x="1225" y="548" width="155" height="28" class="tag"/>
+  <text x="1235" y="568" class="tagText">Export/Reports</text>
+  <path class="arrow" d="M1325 525 L1325 590"/>
+
+  <!-- External data -->
+  <rect x="430" y="795" width="420" height="125" class="group"/>
+  <text x="560" y="826" class="section">External Data</text>
+  <rect x="500" y="850" width="280" height="58" class="box"/>
+  <text x="535" y="887" class="boxText">Google Earth Engine</text>
+  <rect x="565" y="735" width="150" height="28" class="tag"/>
+  <text x="576" y="755" class="tagText">Satellite Data</text>
+  <path class="arrow" d="M655 652 L655 735"/>
+  <path class="arrow" d="M655 763 L655 850"/>
+
+  <!-- Local services / files -->
+  <rect x="990" y="795" width="660" height="125" class="group"/>
+  <text x="1245" y="826" class="section">Local Services</text>
+
+  <rect x="1030" y="850" width="180" height="58" class="store"/>
+  <text x="1063" y="886" class="smallText">SQLite DB</text>
+
+  <rect x="1240" y="850" width="190" height="58" class="store"/>
+  <text x="1268" y="886" class="smallText">Model Artifacts</text>
+
+  <rect x="1460" y="850" width="150" height="58" class="store"/>
+  <text x="1485" y="886" class="smallText">Reports</text>
+
+  <rect x="1042" y="735" width="92" height="28" class="tag"/>
+  <text x="1052" y="755" class="tagText">Records</text>
+  <path class="arrow" d="M990 652 L990 735 L1120 735 L1120 850"/>
+
+  <rect x="1225" y="735" width="145" height="28" class="tag"/>
+  <text x="1235" y="755" class="tagText">Trained Models</text>
+  <path class="arrow" d="M320 652 L320 760 L1335 760 L1335 850"/>
+
+  <rect x="1465" y="735" width="82" height="28" class="tag"/>
+  <text x="1476" y="755" class="tagText">Outputs</text>
+  <path class="arrow" d="M1325 652 L1325 780 L1535 780 L1535 850"/>
+
+  <!-- Response flow -->
+  <rect x="1175" y="300" width="160" height="30" class="tag"/>
+  <text x="1186" y="321" class="tagText">Prediction Results</text>
+  <path class="arrow" d="M1040 450 L1255 450 L1255 330"/>
+  <path class="arrow" d="M1255 300 L1100 247"/>
+</svg>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <style>
+      .bg { fill: #f6f8fb; }
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 42px; font-weight: 700; fill: #122033; }
+      .subtitle { font-family: "Segoe UI", Arial, sans-serif; font-size: 20px; fill: #536274; }
+      .section { font-family: "Segoe UI", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #ffffff; letter-spacing: .5px; }
+      .box-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 23px; font-weight: 700; fill: #172033; }
+      .box-text { font-family: "Segoe UI", Arial, sans-serif; font-size: 17px; fill: #3d4a5c; }
+      .small { font-family: "Segoe UI", Arial, sans-serif; font-size: 15px; fill: #59687b; }
+      .tag { font-family: "Segoe UI", Arial, sans-serif; font-size: 14px; font-weight: 600; fill: #ffffff; }
+      .card { fill: #ffffff; stroke: #d7dee8; stroke-width: 2; rx: 14; }
+      .card-blue { fill: #eef7ff; stroke: #9cc7ed; stroke-width: 2; rx: 14; }
+      .card-green { fill: #effaf2; stroke: #96d3a6; stroke-width: 2; rx: 14; }
+      .card-orange { fill: #fff6e8; stroke: #e8bd72; stroke-width: 2; rx: 14; }
+      .card-red { fill: #fff0f0; stroke: #e5a1a1; stroke-width: 2; rx: 14; }
+      .card-purple { fill: #f5f1ff; stroke: #b7a7ee; stroke-width: 2; rx: 14; }
+      .header-blue { fill: #1769aa; rx: 10; }
+      .header-green { fill: #2f855a; rx: 10; }
+      .header-orange { fill: #b46a12; rx: 10; }
+      .header-purple { fill: #6b46c1; rx: 10; }
+      .header-red { fill: #b83232; rx: 10; }
+      .arrow { stroke: #46576b; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+      .arrow-soft { stroke: #7890a8; stroke-width: 2.5; fill: none; marker-end: url(#arrowhead-soft); stroke-dasharray: 8 7; }
+      .pipe { stroke: #25364a; stroke-width: 4; fill: none; marker-end: url(#arrowhead); }
+      .pill { fill: #25364a; rx: 15; }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#46576b"/>
+    </marker>
+    <marker id="arrowhead-soft" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#7890a8"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1600" height="1000"/>
+
+  <text x="70" y="70" class="title">AquaPredict System Architecture</text>
+  <text x="72" y="105" class="subtitle">Local runtime with Google Earth Engine data access, FastAPI services, ML inference, SQLite storage, and reporting</text>
+
+  <rect x="70" y="145" width="1460" height="780" fill="#ffffff" stroke="#d7dee8" stroke-width="2" rx="22"/>
+
+  <rect x="105" y="180" width="295" height="54" class="header-blue"/>
+  <text x="125" y="214" class="section">PRESENTATION USER LAYER</text>
+
+  <rect x="105" y="260" width="295" height="155" class="card-blue"/>
+  <text x="130" y="302" class="box-title">User</text>
+  <text x="130" y="337" class="box-text">Uses browser interface</text>
+  <text x="130" y="366" class="box-text">Selects map location</text>
+  <text x="130" y="395" class="box-text">Runs predictions and views reports</text>
+
+  <rect x="105" y="480" width="295" height="200" class="card-blue"/>
+  <text x="130" y="523" class="box-title">Frontend Web App</text>
+  <text x="130" y="558" class="box-text">Next.js dashboard</text>
+  <text x="130" y="587" class="box-text">Leaflet map interaction</text>
+  <text x="130" y="616" class="box-text">Prediction pages</text>
+  <text x="130" y="645" class="box-text">Charts, settings, reports</text>
+
+  <rect x="475" y="180" width="310" height="54" class="header-green"/>
+  <text x="495" y="214" class="section">APPLICATION SERVICE LAYER</text>
+
+  <rect x="475" y="260" width="310" height="200" class="card-green"/>
+  <text x="500" y="302" class="box-title">FastAPI Backend</text>
+  <text x="500" y="337" class="box-text">REST API endpoints</text>
+  <text x="500" y="366" class="box-text">Swagger API docs</text>
+  <text x="500" y="395" class="box-text">Request validation</text>
+  <text x="500" y="424" class="box-text">Coordinates all modules</text>
+
+  <rect x="475" y="520" width="310" height="190" class="card-green"/>
+  <text x="500" y="562" class="box-title">Core Services</text>
+  <text x="500" y="597" class="box-text">GEE service</text>
+  <text x="500" y="626" class="box-text">Inference pipeline</text>
+  <text x="500" y="655" class="box-text">Analytics service</text>
+  <text x="500" y="684" class="box-text">Export and report service</text>
+
+  <rect x="855" y="180" width="310" height="54" class="header-purple"/>
+  <text x="875" y="214" class="section">INTELLIGENCE LAYER</text>
+
+  <rect x="855" y="260" width="310" height="215" class="card-purple"/>
+  <text x="880" y="302" class="box-title">Prediction Models</text>
+  <text x="880" y="337" class="box-text">Linear Regression</text>
+  <text x="880" y="366" class="box-text">Random Forest</text>
+  <text x="880" y="395" class="box-text">XGBoost</text>
+  <text x="880" y="424" class="small">Precipitation forecasting using</text>
+  <text x="880" y="449" class="small">engineered climate features</text>
+
+  <rect x="855" y="535" width="310" height="175" class="card-purple"/>
+  <text x="880" y="577" class="box-title">Aquifer Suitability</text>
+  <text x="880" y="612" class="box-text">Rule-based scoring model</text>
+  <text x="880" y="641" class="box-text">Presence / absence result</text>
+  <text x="880" y="670" class="box-text">Confidence range and depth bands</text>
+
+  <rect x="1235" y="180" width="260" height="54" class="header-orange"/>
+  <text x="1255" y="214" class="section">DATA LAYER</text>
+
+  <rect x="1235" y="260" width="260" height="185" class="card-orange"/>
+  <text x="1260" y="302" class="box-title">Google Earth Engine</text>
+  <text x="1260" y="337" class="box-text">CHIRPS rainfall</text>
+  <text x="1260" y="366" class="box-text">ERA5 climate data</text>
+  <text x="1260" y="395" class="box-text">SRTM terrain</text>
+  <text x="1260" y="424" class="box-text">NDVI / land cover</text>
+
+  <rect x="1235" y="500" width="260" height="210" class="card-orange"/>
+  <text x="1260" y="542" class="box-title">Local SQLite DB</text>
+  <text x="1260" y="577" class="box-text">raw_weather_data</text>
+  <text x="1260" y="606" class="box-text">ml_features</text>
+  <text x="1260" y="635" class="box-text">predictions</text>
+  <text x="1260" y="664" class="box-text">model_metadata</text>
+  <text x="1260" y="693" class="box-text">app_logs</text>
+
+  <rect x="475" y="770" width="690" height="105" class="card-red"/>
+  <text x="500" y="813" class="box-title">Outputs for Demonstration</text>
+  <text x="500" y="848" class="box-text">Interactive maps, precipitation forecasts, aquifer status, confidence visualization, saved prediction history, charts, exported reports</text>
+
+  <path class="pipe" d="M 400 580 C 430 580 445 365 475 365"/>
+  <path class="pipe" d="M 785 365 C 815 365 825 365 855 365"/>
+  <path class="arrow" d="M 785 610 C 815 610 825 615 855 615"/>
+  <path class="arrow" d="M 1165 365 C 1195 365 1205 352 1235 352"/>
+  <path class="arrow" d="M 1235 605 C 1200 605 1195 610 1165 610"/>
+  <path class="arrow" d="M 630 710 C 630 745 655 765 705 770"/>
+  <path class="arrow" d="M 1010 710 C 1010 745 985 765 930 770"/>
+  <path class="arrow-soft" d="M 1365 445 C 1365 470 1365 480 1365 500"/>
+  <path class="arrow-soft" d="M 630 460 C 630 490 630 500 630 520"/>
+  <path class="arrow-soft" d="M 1010 475 C 1010 505 1010 520 1010 535"/>
+
+  <rect x="445" y="352" width="92" height="30" class="pill"/>
+  <text x="461" y="372" class="tag">HTTPS API</text>
+
+  <rect x="791" y="350" width="82" height="30" class="pill"/>
+  <text x="808" y="370" class="tag">Features</text>
+
+  <rect x="1172" y="338" width="70" height="30" class="pill"/>
+  <text x="1188" y="358" class="tag">Fetch</text>
+
+  <rect x="1186" y="592" width="58" height="30" class="pill"/>
+  <text x="1200" y="612" class="tag">Save</text>
+
+  <text x="105" y="925" class="small">Deployment note: runs in a local runtime. Google Earth Engine is used as the remote geospatial data source, while SQLite stores local records and prediction history.</text>
+</svg>
